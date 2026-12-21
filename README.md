@@ -1,11 +1,16 @@
 # Network Monitor
 
-![Network Monitor](https://github.com/harindujayakody/network-monitor/assets/9878813/446c3b9a-543e-4c6e-a28e-341a611f3973)
+![Network Monitor]https://github.com/27pawan
 
-![follow](https://img.shields.io/github/followers/harindujayakody.svg?style=social&label=Follow&maxAge=2592000)
-![stars](https://img.shields.io/github/stars/harindujayakody/network-monitor.svg)
-![issues](https://img.shields.io/github/issues/harindujayakody/network-monitor.svg)
-![pr](https://img.shields.io/github/issues-pr/harindujayakody/network-monitor.svg)
+
+![Follow](https://img.shields.io/github/followers/27pawan.svg?style=social&label=Follow)
+
+![Stars](https://img.shields.io/github/stars/27pawan/Network_monitoring.svg)
+
+![Issues](https://img.shields.io/github/issues/27pawan/Network_monitoring.svg)
+
+![Pull Requests](https://img.shields.io/github/issues-pr/27pawan/Network_monitoring.svg)
+
 
 ## Overview
 
